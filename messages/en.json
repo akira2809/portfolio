@@ -1,0 +1,136 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "letsTalk": "Let's Talk"
+  },
+  "Hero": {
+    "available": "Available for freelance work",
+    "heading": "I Design Beautiful Digital Products & Experiences",
+    "subtitle": "Product designer & frontend developer crafting high-impact digital experiences for brands that want to stand out.",
+    "viewWork": "View My Work",
+    "getInTouch": "Get In Touch",
+    "scroll": "Scroll"
+  },
+  "Showcase": {
+    "selectedWork": "Selected Work",
+    "projectsDefine": "Projects that define our craft.",
+    "scrollExplore": "Scroll to explore our featured work",
+    "featured": "Featured Projects",
+    "dragOrScroll": "Drag or scroll"
+  },
+  "Why": {
+    "title": "Why Work With Me",
+    "heading": "Design that ships.",
+    "headingAccent": "Not just beautiful mockups.",
+    "subtitle": "I bridge the gap between design and development — delivering products that are both beautiful to look at and flawless to use."
+  },
+  "Services": {
+    "title": "Services",
+    "heading": "What I Do Best",
+    "subtitle": "Focused offerings designed to deliver maximum impact for your product.",
+    "startProject": "Start a Project",
+    "popular": "Most Popular",
+    "enterprise": "Enterprise",
+    "from": "From"
+  },
+  "Stats": {
+    "yearsExperience": "Years Experience",
+    "projectsShipped": "Projects Shipped",
+    "happyClients": "Happy Clients",
+    "awardsWon": "Awards Won"
+  },
+  "Process": {
+    "title": "Process",
+    "heading": "How We Work Together",
+    "discover": "Discover",
+    "define": "Define",
+    "design": "Design",
+    "deliver": "Deliver"
+  },
+  "Testimonials": {
+    "title": "Testimonials",
+    "heading": "What Clients Say"
+  },
+  "CTA": {
+    "letsCollaborate": "Let's Collaborate",
+    "heading": "Have a project in mind?",
+    "headingAccent": "Let's make it happen.",
+    "subtitle": "I'm currently open for freelance projects and exciting collaborations. Drop me a message and let's create something amazing.",
+    "startProject": "Start a Project"
+  },
+  "About": {
+    "aboutMe": "About Me",
+    "aboutIntro": "I'm Kha — a product designer & frontend developer who believes great design is invisible until you notice everything feels right.",
+    "bio1": "With over 6 years crafting digital products, I've helped startups, agencies, and enterprises ship experiences that people genuinely enjoy using. Based in Ho Chi Minh City, I work with clients worldwide — from Silicon Valley fintechs to Southeast Asian edtechs.",
+    "bio2": "My approach sits at the intersection of strategic thinking and obsessive attention to craft. I don't just make things look good — I make them work beautifully. Frontend code is my native language, which means I design with implementation in mind.",
+    "skillsTitle": "Skills & Expertise",
+    "whereStarted": "Where it started",
+    "drawnToDesign": "Drawn to design before I knew the word.",
+    "whereStartedText1": "I grew up sketching logos on notebook margins and designing Myspace layouts for friends. What started as a hobby became a calling. At 19, I enrolled in graphic design — not because I was told to, but because I couldn't imagine doing anything else.",
+    "whereStartedText2": "The first time I coded a button that actually clicked and did something? That feeling never left me. I was hooked on the intersection of craft and function — where design meets engineering.",
+    "breakthrough": "The breakthrough",
+    "breakthroughHeading": "That project that changed everything.",
+    "breakthroughText1": "In 2019, I took on a project that terrified me — a healthcare dashboard for a startup with zero budget and an impossible deadline. Two weeks, twelve screens, one developer who spoke zero design.",
+    "breakthroughText2": "I shipped it. They scaled to 50,000 users. And I realized: design isn't about the tools. It's about solving problems that matter. Since then, I've never backed down from a hard brief.",
+    "quote": "The hard projects are the ones worth doing.",
+    "whatIDo": "What I do",
+    "toolsCraft": "Tools & craft.",
+    "memories": "Memories",
+    "memoriesHeading": "Moments worth keeping close.",
+    "awards": "Recognition",
+    "awardsHeading": "Awards & milestones.",
+    "today": "Today",
+    "todayHeading": "Still building. Still learning.",
+    "todayText1": "Six years in, I still get excited about a great grid system and lose track of time debugging a tricky CSS animation. The difference is — now I know when to step back and ask if the design actually solves the problem.",
+    "todayText2": "I work with a small number of clients at a time, which means every project gets my full attention. If you want to build something that matters, let's talk.",
+    "startConversation": "Start a Conversation",
+    "designStudent": "Design Student"
+  },
+  "Timeline": {
+    "title": "Journey",
+    "heading": "Career Timeline",
+    "journey": "The journey",
+    "sixYears": "Six years of building things that matter."
+  },
+  "Projects": {
+    "title": "Projects",
+    "all": "All Projects",
+    "featured": "Featured Projects",
+    "filter": {
+      "all": "All",
+      "web": "Web",
+      "mobile": "Mobile",
+      "branding": "Branding",
+      "uiux": "UI/UX"
+    },
+    "viewProject": "View Project"
+  },
+  "Contact": {
+    "title": "Contact",
+    "heading": "Get in Touch",
+    "subtitle": "Have a project in mind? Let's talk about it.",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Tell me about your project",
+      "send": "Send Message",
+      "sending": "Sending..."
+    },
+    "availability": "Currently available for new projects",
+    "responseTime": "I usually respond within 24 hours"
+  },
+  "Footer": {
+    "tagline": "Crafting digital experiences that blend aesthetic precision with technical excellence.",
+    "copyright": "All rights reserved.",
+    "credits": "Designed & built with precision."
+  },
+  "Common": {
+    "scroll": "Scroll",
+    "viewAll": "View all",
+    "backToTop": "Back to top"
+  }
+}

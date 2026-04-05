@@ -1,0 +1,548 @@
+@import "tailwindcss";
+@plugin '../hero.ts';
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+
+/* ============================================
+   DESIGN TOKENS — shoring.io inspired portfolio
+   ============================================ */
+
+@theme {
+  /* Colors */
+  --color-bg: #050505;
+  --color-surface: #0A0A0A;
+  --color-surface-2: #141414;
+  --color-border: #1F1F1F;
+  --color-border-hover: #BFFF00;
+  --color-accent: #BFFF00;
+  --color-accent-dim: #8FBF00;
+  --color-text: #FFFFFF;
+  --color-text-secondary: #A0A0A0;
+  --color-text-tertiary: #5A5A5A;
+
+  /* Fonts */
+  --font-syne: var(--font-syne), 'Syne', sans-serif;
+  --font-inter: var(--font-inter), 'Inter', sans-serif;
+  --font-mono: var(--font-mono), 'JetBrains Mono', monospace;
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   TYPOGRAPHY UTILITIES
+   ============================================ */
+
+.font-syne {
+  font-family: var(--font-syne);
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Display — 80px */
+.text-display {
+  font-family: var(--font-syne);
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+/* Hero — 56px */
+.text-hero {
+  font-family: var(--font-syne);
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+/* H1 — 40px */
+.text-h1 {
+  font-family: var(--font-syne);
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+/* H2 — 32px */
+.text-h2 {
+  font-family: var(--font-syne);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* H3 — 24px */
+.text-h3 {
+  font-family: var(--font-syne);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+/* ============================================
+   LAYOUT UTILITIES
+   ============================================ */
+
+.container-portfolio {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-portfolio {
+    padding-inline: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-portfolio {
+    padding-inline: 4rem;
+  }
+}
+
+/* ============================================
+   COMPONENT UTILITIES
+   ============================================ */
+
+/* Card base */
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0;
+  transition: border-color 200ms ease-out, transform 200ms ease-out;
+}
+
+.card:hover {
+  border-color: var(--color-border-hover);
+  transform: translateY(-4px);
+}
+
+/* Lime button */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-accent);
+  color: #000;
+  font-family: var(--font-syne);
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 150ms ease-out, transform 150ms ease-out;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent-dim);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Ghost button */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: var(--color-text);
+  font-family: var(--font-syne);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: border-color 150ms ease-out, color 150ms ease-out;
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* Eyebrow label */
+.eyebrow {
+  font-family: var(--font-inter);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* Grid background pattern */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ============================================
+   SCROLLBAR STYLING
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-tertiary);
+}
+
+/* ============================================
+   SELECTION
+   ============================================ */
+
+::selection {
+  background-color: var(--color-accent);
+  color: #000;
+}
+
+/* ============================================
+   FOCUS STATES
+   ============================================ */
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   MARQUEE ANIMATION
+   ============================================ */
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* ============================================
+   FADE IN ANIMATION
+   ============================================ */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* ============================================
+   LIGHT MODE
+   ============================================ */
+
+html.light {
+  --color-bg: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F0F0F0;
+  --color-border: #E0E0E0;
+  --color-border-hover: #BFFF00;
+  --color-accent: #BFFF00;
+  --color-accent-dim: #9FCC00;
+  --color-text: #111111;
+  --color-text-secondary: #5A5A5A;
+  --color-text-tertiary: #9A9A9A;
+}
+
+html.light body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+html.light .card {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+html.light .card:hover {
+  border-color: var(--color-border-hover);
+}
+
+html.light .grid-bg {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+}
+
+/* ============================================
+   LIGHT MODE GLOBAL OVERRIDES
+   ============================================ */
+
+/* Body */
+html.light body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Headings */
+html.light h1, html.light h2, html.light h3, html.light h4 {
+  color: var(--color-text) !important;
+}
+html.light .text-display, html.light .text-h2 {
+  color: var(--color-text) !important;
+}
+html.light .text-white, html.light .eyebrow {
+  color: var(--color-text) !important;
+}
+
+/* Paragraphs & body text */
+html.light p, html.light span, html.light li {
+  color: var(--color-text-secondary);
+}
+
+/* Navbar */
+html.light header {
+  color: var(--color-text) !important;
+  background-color: var(--color-bg) !important;
+}
+html.light header nav a {
+  color: var(--color-text-secondary) !important;
+}
+html.light header nav a:hover {
+  color: var(--color-text) !important;
+}
+html.light header .text-\[\#A0A0A0\] {
+  color: var(--color-text-secondary) !important;
+}
+html.light header .text-\[\#5A5A5A\] {
+  color: var(--color-text-tertiary) !important;
+}
+html.light header .text-\[\#BFFF00\] {
+  color: var(--color-accent) !important;
+}
+
+/* Buttons */
+html.light .btn-primary {
+  background-color: var(--color-text) !important;
+  color: var(--color-bg) !important;
+  border-color: var(--color-border) !important;
+}
+html.light .btn-primary:hover {
+  background-color: var(--color-text) !important;
+}
+html.light .btn-ghost {
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+html.light .btn-ghost:hover {
+  background-color: var(--color-text) !important;
+  color: var(--color-bg) !important;
+}
+
+/* Sections & backgrounds */
+html.light section {
+  background-color: var(--color-bg) !important;
+}
+html.light .bg-\[\#050505\] {
+  background-color: var(--color-bg) !important;
+}
+html.light .bg-\[\#0A0A0A\] {
+  background-color: var(--color-surface-2) !important;
+}
+html.light .bg-\[\#050505\]\/90 {
+  background-color: rgba(250,250,250,0.92) !important;
+}
+
+/* Grid background */
+html.light .grid-bg {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
+}
+
+/* Borders */
+html.light .border-\[\#1F1F1F\] {
+  border-color: var(--color-border) !important;
+}
+html.light .border-\[\#BFFF00\] {
+  border-color: var(--color-accent) !important;
+}
+
+/* Cards */
+html.light .card {
+  background-color: var(--color-surface) !important;
+  border-color: var(--color-border) !important;
+}
+html.light .card:hover {
+  border-color: var(--color-border-hover) !important;
+}
+
+/* Badge & accent bg */
+html.light .bg-\[\#BFFF00\] {
+  background-color: var(--color-accent) !important;
+}
+html.light .text-\[\#BFFF00\] {
+  color: var(--color-accent) !important;
+}
+
+/* CTA section */
+html.light .bg-\[\#BFFF00\] {
+  background-color: var(--color-accent) !important;
+}
+
+/* Footer */
+html.light footer {
+  color: var(--color-text-secondary) !important;
+  background-color: var(--color-bg) !important;
+}
+html.light footer a {
+  color: var(--color-text-secondary) !important;
+}
+html.light footer .text-white {
+  color: var(--color-text) !important;
+}
+
+/* Form fields */
+html.light input, html.light textarea, html.light select {
+  background-color: var(--color-surface) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+html.light input::placeholder, html.light textarea::placeholder {
+  color: var(--color-text-tertiary) !important;
+}
+
+/* Custom cursor */
+html.light .mix-blend-difference > div {
+  background-color: var(--color-text) !important;
+}
+
+/* Horizontal scroll showcase */
+html.light .showcase-card {
+  background-color: var(--color-surface) !important;
+}
+
+/* ============================================
+   SECTION SPACING & SCROLL FIXES
+   ============================================ */
+
+/* Smooth scroll with navbar offset */
+html {
+  scroll-padding-top: 80px;
+}
+
+/* Horizontal showcase — prevent layout shift */
+.showcase-card {
+  will-change: transform, opacity;
+}
+
+/* Counter number font — tabular figures */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Image loading placeholder */
+img {
+  background-color: var(--color-surface-2);
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+/* ============================================
+   FLOATING SHAPE ANIMATIONS
+   ============================================ */
+@keyframes float1 {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  33% { transform: translateY(-20px) translateX(10px); }
+  66% { transform: translateY(10px) translateX(-8px); }
+}
+@keyframes float2 {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(-15px) translateX(-12px); }
+  75% { transform: translateY(18px) translateX(6px); }
+}
+@keyframes float3 {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-25px) translateX(8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

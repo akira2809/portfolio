@@ -1,0 +1,136 @@
+{
+  "Navigation": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "projects": "Dự án",
+    "contact": "Liên hệ",
+    "letsTalk": "Kết nối"
+  },
+  "Hero": {
+    "available": "Sẵn sàng nhận việc freelance",
+    "heading": "Thiết kế những sản phẩm số & trải nghiệm đẹp mắt",
+    "subtitle": "Nhà thiết kế sản phẩm & lập trình viên frontend tạo ra những trải nghiệm số ấn tượng cho thương hiệu muốn nổi bật.",
+    "viewWork": "Xem dự án",
+    "getInTouch": "Liên hệ ngay",
+    "scroll": "Cuộn"
+  },
+  "Showcase": {
+    "selectedWork": "Dự án tiêu biểu",
+    "projectsDefine": "Những dự án định hình tay nghề của tôi.",
+    "scrollExplore": "Cuộn để khám phá các dự án nổi bật",
+    "featured": "Dự án nổi bật",
+    "dragOrScroll": "Kéo hoặc cuộn"
+  },
+  "Why": {
+    "title": "Tại sao chọn tôi",
+    "heading": "Thiết kế mà sản phẩm thực sự.",
+    "headingAccent": "Không chỉ là mockup đẹp.",
+    "subtitle": "Tôi làm cầu nối giữa thiết kế và phát triển — tạo ra sản phẩm vừa đẹp mắt vừa hoạt động hoàn hảo."
+  },
+  "Services": {
+    "title": "Dịch vụ",
+    "heading": "Điều tôi làm tốt nhất",
+    "subtitle": "Những dịch vụ được thiết kế riêng để tạo tác động lớn nhất cho sản phẩm của bạn.",
+    "startProject": "Bắt đầu dự án",
+    "popular": "Phổ biến nhất",
+    "enterprise": "Doanh nghiệp",
+    "from": "Từ"
+  },
+  "Stats": {
+    "yearsExperience": "Năm kinh nghiệm",
+    "projectsShipped": "Dự án đã hoàn thành",
+    "happyClients": "Khách hàng hài lòng",
+    "awardsWon": "Giải thưởng đạt được"
+  },
+  "Process": {
+    "title": "Quy trình",
+    "heading": "Cách chúng ta làm việc cùng nhau",
+    "discover": "Khám phá",
+    "define": "Định hình",
+    "design": "Thiết kế",
+    "deliver": "Hoàn thiện"
+  },
+  "Testimonials": {
+    "title": "Đánh giá",
+    "heading": "Khách hàng nói gì"
+  },
+  "CTA": {
+    "letsCollaborate": "Cùng hợp tác",
+    "heading": "Bạn có ý tưởng cho dự án?",
+    "headingAccent": "Hãy biến nó thành hiện thực.",
+    "subtitle": "Tôi đang mở tiếp nhận các dự án freelance và cộng tác thú vị. Hãy nhắn cho tôi, chúng ta sẽ tạo ra điều gì đó tuyệt vời.",
+    "startProject": "Bắt đầu dự án"
+  },
+  "About": {
+    "aboutMe": "Giới thiệu",
+    "aboutIntro": "Tôi là Kha — nhà thiết kế sản phẩm & lập trình viên frontend, người tin rằng thiết kế tuyệt vời là thứ bạn không nhận ra cho đến khi mọi thứ cảm thấy hoàn hảo.",
+    "bio1": "Hơn 6 năm tạo ra các sản phẩm số, tôi đã giúp startup, agency và doanh nghiệp vận chuyển trải nghiệm mà người dùng thực sự thích. Tôi sống ở TP.HCM, làm việc với khách hàng trên toàn thế giới — từ fintech Silicon Valley đến edtech Đông Nam Á.",
+    "bio2": "Cách tiếp cận của tôi nằm ở giao điểm giữa tư duy chiến lược và sự chú ý đến từng chi tiết. Tôi không chỉ làm mọi thứ trông đẹp — tôi làm chúng hoạt động hoàn hảo. Code frontend là ngôn ngữ mẹ đẻ của tôi, có nghĩa là tôi thiết kế với việc triển khai trong đầu.",
+    "skillsTitle": "Kỹ năng & Chuyên môn",
+    "whereStarted": "Nơi mọi thứ bắt đầu",
+    "drawnToDesign": "Yêu thiết kế từ khi chưa biết gọi tên nó.",
+    "whereStartedText1": "Tôi lớn lên với việc vẽ logo trên mép vở và thiết kế layout Myspace cho bạn bè. Thứ bắt đầu như sở thích dần trở thành đam mê. Năm 19 tuổi, tôi theo học thiết kế đồ họa — không phải vì ai đó bảo, mà vì tôi không thể tưởng tượng mình làm gì khác.",
+    "whereStartedText2": "Lần đầu tôi code một nút bấm mà nó thực sự click và làm được gì đó? Cảm giác đó không bao giờ rời bỏ tôi. Tôi bị cuốn vào giao điểm của thủ công và chức năng — nơi thiết kế gặp gỡ kỹ thuật.",
+    "breakthrough": "Bước ngoặt",
+    "breakthroughHeading": "Dự án đã thay đổi tất cả.",
+    "breakthroughText1": "Năm 2019, tôi nhận một dự án khiến tôi sợ hãi — một dashboard y tế cho startup với ngân sách bằng không và deadline bất khả thi. Hai tuần, mười hai màn hình, một developer không biết gì về design.",
+    "breakthroughText2": "Tôi hoàn thành nó. Họ mở rộng lên 50,000 người dùng. Và tôi nhận ra: thiết kế không phải về công cụ. Nó về việc giải quyết vấn đề thực sự. Từ đó, tôi chưa bao giờ lùi bước trước một brief khó.",
+    "quote": "Những dự án khó mới là những dự án đáng làm.",
+    "whatIDo": "Những gì tôi làm",
+    "toolsCraft": "Công cụ & thủ công.",
+    "memories": "Kỷ niệm",
+    "memoriesHeading": "Những khoảnh khắc đáng giữ gìn.",
+    "awards": "Giải thưởng",
+    "awardsHeading": "Giải thưởng & cột mốc.",
+    "today": "Hôm nay",
+    "todayHeading": "Vẫn đang xây. Vẫn đang học.",
+    "todayText1": "Sáu năm rồi, tôi vẫn phấn khích với một grid system đẹp và quên cả giờ debug animation CSS rắc rối. Điểm khác bây giờ là — tôi biết khi nào cần dừng lại và tự hỏi liệu thiết kế có thực sự giải quyết được vấn đề không.",
+    "todayText2": "Tôi làm việc với số lượng khách hàng giới hạn, có nghĩa mỗi dự án đều nhận được sự tập trung toàn phần của tôi. Nếu bạn muốn xây điều gì đó quan trọng, hãy nói chuyện.",
+    "startConversation": "Bắt đầu cuộc trò chuyện",
+    "designStudent": "Sinh viên Thiết kế"
+  },
+  "Timeline": {
+    "title": "Hành trình",
+    "heading": "Lộ trình sự nghiệp",
+    "journey": "Hành trình",
+    "sixYears": "Sáu năm xây dựng những điều quan trọng."
+  },
+  "Projects": {
+    "title": "Dự án",
+    "all": "Tất cả dự án",
+    "featured": "Dự án nổi bật",
+    "filter": {
+      "all": "Tất cả",
+      "web": "Web",
+      "mobile": "Di động",
+      "branding": "Thương hiệu",
+      "uiux": "UI/UX"
+    },
+    "viewProject": "Xem dự án"
+  },
+  "Contact": {
+    "title": "Liên hệ",
+    "heading": "Kết nối với tôi",
+    "subtitle": "Bạn có ý tưởng cho dự án? Hãy nói chuyện về nó.",
+    "form": {
+      "name": "Tên của bạn",
+      "email": "Địa chỉ Email",
+      "subject": "Chủ đề",
+      "message": "Kể về dự án của bạn",
+      "send": "Gửi tin nhắn",
+      "sending": "Đang gửi..."
+    },
+    "availability": "Hiện đang sẵn sàng nhận dự án mới",
+    "responseTime": "Tôi thường phản hồi trong vòng 24 giờ"
+  },
+  "Footer": {
+    "tagline": "Kiến tạo trải nghiệm số kết hợp giữa thẩm mỹ tinh tế và xuất sắc kỹ thuật.",
+    "copyright": "Mọi quyền được bảo lưu.",
+    "credits": "Thiết kế & phát triển với sự tỉ mỉ."
+  },
+  "Common": {
+    "scroll": "Cuộn",
+    "viewAll": "Xem tất cả",
+    "backToTop": "Lên đầu trang"
+  }
+}
